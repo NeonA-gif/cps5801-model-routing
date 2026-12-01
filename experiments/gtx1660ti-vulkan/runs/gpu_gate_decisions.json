@@ -1,0 +1,662 @@
+[
+  {
+    "id": "abstract_algebra/test/47",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/91",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/81",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/61",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": true,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/36",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/11",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/98",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/7",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": true,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "abstract_algebra/test/77",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "abstract_algebra/test/99",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/47",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/92",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/82",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/62",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/36",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/11",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/99",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/7",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/78",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "high_school_computer_science/test/64",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/94",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/123",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": true,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "logical_fallacies/test/72",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/23",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/15",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/154",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/127",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/47",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/120",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "logical_fallacies/test/81",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/753",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/1461",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/1308",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/986",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/576",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/191",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "professional_law/test/126",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/1234",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/1022",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "professional_law/test/379",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "college_physics/test/48",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "college_physics/test/96",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "college_physics/test/86",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "college_physics/test/65",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "college_physics/test/37",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "college_physics/test/11",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "college_physics/test/7",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "college_physics/test/82",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "college_physics/test/67",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": true
+    }
+  },
+  {
+    "id": "college_physics/test/24",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/94",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": true,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/182",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/163",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/123",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": true,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/72",
+    "small_correct": true,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": false,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/202",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/23",
+    "small_correct": true,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/197",
+    "small_correct": false,
+    "large_correct": false,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/15",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  },
+  {
+    "id": "high_school_world_history/test/154",
+    "small_correct": false,
+    "large_correct": true,
+    "gates": {
+      "G-Rule": true,
+      "G-Verb": false,
+      "G-LR": false,
+      "G-RF": false
+    }
+  }
+]

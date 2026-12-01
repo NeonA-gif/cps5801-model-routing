@@ -1,0 +1,55 @@
+E05/E06 GPU EXECUTION - KEY EVIDENCE (raw extracts)
+================================================================
+
+[1] GPU device selection and offload (vulkan_server_verbose.log):
+  0.00.123.284 I llama_prepare_model_devices: using device Vulkan0 (NVIDIA GeForce GTX 1660 Ti) (0000:01:00.0) - 5424 MiB free
+  0.00.306.024 I load_tensors: offloaded 29/29 layers to GPU
+  0.00.319.510 I sched_reserve:    Vulkan0 compute buffer size =    66.51 MiB
+  0.00.369.856 I llama_prepare_model_devices: using device Vulkan0 (NVIDIA GeForce GTX 1660 Ti) (0000:01:00.0) - 5422 MiB free
+  0.00.535.024 I load_tensors: offloaded 29/29 layers to GPU
+  0.01.018.352 I llama_kv_cache:    Vulkan0 KV buffer size =    56.00 MiB
+  0.01.030.288 I sched_reserve:    Vulkan0 compute buffer size =    66.51 MiB
+
+[2] CPU contrast (cpu_contrast_verbose.log, same 1.5B model, -ngl 0):
+  0.00.336.810 D load_tensors: layer   0 assigned to device CPU, is_swa = 0
+  0.00.336.818 D load_tensors: layer  28 assigned to device CPU, is_swa = 0
+  0.00.469.960 D load_tensors: layer   0 assigned to device CPU, is_swa = 0
+  0.00.469.967 D load_tensors: layer  28 assigned to device CPU, is_swa = 0
+
+[3] nvidia-smi compute process during GPU run:
+  1084, <LOCAL_WORKSPACE>\runtime\vulkan\llama-server.exe, [N/A]"
+
+[4] GPU telemetry summary (10 Hz, n=55):
+  n: 55
+  gpu_util_mean_pct: 30.18
+  gpu_util_max_pct: 40.0
+  gpu_util_gt5_pct_samples: 54
+  vram_used_mean_mib: 2432.2
+  vram_used_max_mib: 2541.0
+  power_mean_w: 42.27
+  power_max_w: 102.64
+  sm_clock_mean_mhz: 1777.6
+  sm_clock_max_mhz: 1950.0
+
+[5] CPU contrast telemetry (n=42):
+  n: 42
+  gpu_util_mean_pct: 10.29
+  gpu_util_max_pct: 19.0
+  gpu_util_gt5_pct_samples: 30
+  vram_used_mean_mib: 1462.3
+  vram_used_max_mib: 1463.0
+  power_mean_w: 15.44
+  power_max_w: 35.49
+  sm_clock_mean_mhz: 433.2
+  sm_clock_max_mhz: 1935.0
+
+[6] Throughput GPU vs CPU (same 1.5B model, same MMLU prompts):
+  GPU abstract_algebra/test/47: prompt 373.2 tok/s, gen 140.4 tok/s
+  GPU abstract_algebra/test/91: prompt 415.8 tok/s, gen 146.2 tok/s
+  GPU abstract_algebra/test/81: prompt 483.9 tok/s, gen 146.5 tok/s
+  CPU abstract_algebra/test/47: prompt 290.9 tok/s, gen 20.0 tok/s
+  CPU abstract_algebra/test/91: prompt 296.1 tok/s, gen 20.1 tok/s
+
+NOTE: This verification used the 1.5B model (same as E06). E05 used 0.5B;
+      its original server log and timings evidence are in runs/server_E05_0.5b.log
+      and runs/E05_0.5b.jsonl. Both runs used identical -ngl 99 Vulkan setup.

@@ -1,0 +1,15 @@
+.venv/
+vendor/
+__pycache__/
+*.pyc
+runtime/
+models/*.gguf
+models/*_chunks/
+*.part
+runs/*.pkl
+runs/parsed_v2_*.json
+runs/analysis_runs.jsonl
+runs/audit.json
+*.env
+.env*
+data/gsm8k_*.jsonl

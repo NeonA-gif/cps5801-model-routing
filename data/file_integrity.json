@@ -1,0 +1,82 @@
+[
+  {
+    "file": "abstract_algebra_test.parquet",
+    "bytes": 9964,
+    "sha256": "92338cdcdb43d2871691ef9a0e125e633ca57335ed635a635fe6dead94f224c2"
+  },
+  {
+    "file": "abstract_algebra_validation.parquet",
+    "bytes": 3727,
+    "sha256": "b66df87644982b96b6708b1748cf5cdd4c45c476b80ee5f33d1bf104d397f840"
+  },
+  {
+    "file": "college_physics_test.parquet",
+    "bytes": 18641,
+    "sha256": "81b8eafc776b3109fd0ba9f527a7f759b07b92fe953743d3711086e5208aadca"
+  },
+  {
+    "file": "college_physics_validation.parquet",
+    "bytes": 6388,
+    "sha256": "79f20c0d67a0497e6ebc0c434bb0aa562b24d8ec825e22eb94196c3f34317d7d"
+  },
+  {
+    "file": "gsm8k_test.jsonl",
+    "bytes": 749738,
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  {
+    "file": "gsm8k_train.jsonl",
+    "bytes": 4166206,
+    "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+  },
+  {
+    "file": "high_school_computer_science_test.parquet",
+    "bytes": 27253,
+    "sha256": "6e1b210896afc60f2ea3a1b011733b86dedd74690adce6ff0893346089f83252"
+  },
+  {
+    "file": "high_school_computer_science_validation.parquet",
+    "bytes": 5282,
+    "sha256": "1e41b804c5d8e352ccbc6053feffe5ce7f9fe18d6a9b53906bd2a4313ef1fcb0"
+  },
+  {
+    "file": "high_school_world_history_test.parquet",
+    "bytes": 201554,
+    "sha256": "abc9b0182e7cdd19ef7b70ec9734f62436f99e76c740c67f41155611eccbcd7d"
+  },
+  {
+    "file": "high_school_world_history_validation.parquet",
+    "bytes": 38500,
+    "sha256": "e7647086c3e35318ddb47782defe9567d915046076ec2cf8ba736a04c88d0eb1"
+  },
+  {
+    "file": "logical_fallacies_test.parquet",
+    "bytes": 23022,
+    "sha256": "87eefcf75ec88f69379d848bddab3f8936e4d340ef1e51498c334c5a76031fe7"
+  },
+  {
+    "file": "logical_fallacies_validation.parquet",
+    "bytes": 6524,
+    "sha256": "042b2502c81acc880164ec07e8bbf28da7ac87a6c4cbca7f7b0bbe347d38fcfd"
+  },
+  {
+    "file": "mmlu_manifest.json",
+    "bytes": 5568,
+    "sha256": "bae2667529584768e69670bc209805b4f0f0f839e89fd913e94584a8fd175b9e"
+  },
+  {
+    "file": "professional_law_test.parquet",
+    "bytes": 1037057,
+    "sha256": "81cfdb63639fe7839da36aa1156e3f772a4521d532027d2c56f1db8fb30c6c7c"
+  },
+  {
+    "file": "professional_law_validation.parquet",
+    "bytes": 115632,
+    "sha256": "d64b01ffb220ee6857c4a45848fe1b4c262914b34decb07f121298b41db38cba"
+  },
+  {
+    "file": "selected_mmlu.json",
+    "bytes": 98407,
+    "sha256": "9ba86b8025d636ef5c8f286e2256310c8b487ee663930e5002df4d33c4b70fe7"
+  }
+]

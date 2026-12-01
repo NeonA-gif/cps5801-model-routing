@@ -1,0 +1,218 @@
+[
+  {
+    "file": "abstract_algebra_validation.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/abstract_algebra/validation-00000-of-00001.parquet",
+    "sha256": "b66df87644982b96b6708b1748cf5cdd4c45c476b80ee5f33d1bf104d397f840",
+    "rows": 11,
+    "selected_indices": [
+      5,
+      7,
+      4,
+      1,
+      6,
+      0,
+      8,
+      3,
+      10,
+      9
+    ]
+  },
+  {
+    "file": "high_school_computer_science_validation.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_computer_science/validation-00000-of-00001.parquet",
+    "sha256": "1e41b804c5d8e352ccbc6053feffe5ce7f9fe18d6a9b53906bd2a4313ef1fcb0",
+    "rows": 9,
+    "selected_indices": [
+      5,
+      7,
+      2,
+      0,
+      8,
+      3,
+      4,
+      1,
+      6
+    ]
+  },
+  {
+    "file": "logical_fallacies_validation.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/logical_fallacies/validation-00000-of-00001.parquet",
+    "sha256": "042b2502c81acc880164ec07e8bbf28da7ac87a6c4cbca7f7b0bbe347d38fcfd",
+    "rows": 18,
+    "selected_indices": [
+      11,
+      15,
+      9,
+      12,
+      1,
+      14,
+      0,
+      16,
+      7,
+      2
+    ]
+  },
+  {
+    "file": "professional_law_validation.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_law/validation-00000-of-00001.parquet",
+    "sha256": "d64b01ffb220ee6857c4a45848fe1b4c262914b34decb07f121298b41db38cba",
+    "rows": 170,
+    "selected_indices": [
+      94,
+      163,
+      123,
+      72,
+      23,
+      15,
+      154,
+      127,
+      47,
+      120,
+      81
+    ]
+  },
+  {
+    "file": "college_physics_validation.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_physics/validation-00000-of-00001.parquet",
+    "sha256": "79f20c0d67a0497e6ebc0c434bb0aa562b24d8ec825e22eb94196c3f34317d7d",
+    "rows": 11,
+    "selected_indices": [
+      5,
+      7,
+      4,
+      1,
+      6,
+      0,
+      8,
+      3,
+      10,
+      9
+    ]
+  },
+  {
+    "file": "high_school_world_history_validation.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_world_history/validation-00000-of-00001.parquet",
+    "sha256": "e7647086c3e35318ddb47782defe9567d915046076ec2cf8ba736a04c88d0eb1",
+    "rows": 26,
+    "selected_indices": [
+      11,
+      22,
+      20,
+      15,
+      9,
+      2,
+      1,
+      24,
+      5,
+      18
+    ]
+  },
+  {
+    "file": "abstract_algebra_test.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/abstract_algebra/test-00000-of-00001.parquet",
+    "sha256": "92338cdcdb43d2871691ef9a0e125e633ca57335ed635a635fe6dead94f224c2",
+    "rows": 100,
+    "selected_indices": [
+      47,
+      91,
+      81,
+      61,
+      36,
+      11,
+      98,
+      7,
+      77,
+      99
+    ]
+  },
+  {
+    "file": "high_school_computer_science_test.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_computer_science/test-00000-of-00001.parquet",
+    "sha256": "6e1b210896afc60f2ea3a1b011733b86dedd74690adce6ff0893346089f83252",
+    "rows": 100,
+    "selected_indices": [
+      47,
+      92,
+      82,
+      62,
+      36,
+      11,
+      99,
+      7,
+      78,
+      64
+    ]
+  },
+  {
+    "file": "logical_fallacies_test.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/logical_fallacies/test-00000-of-00001.parquet",
+    "sha256": "87eefcf75ec88f69379d848bddab3f8936e4d340ef1e51498c334c5a76031fe7",
+    "rows": 163,
+    "selected_indices": [
+      94,
+      123,
+      72,
+      23,
+      15,
+      154,
+      127,
+      47,
+      120,
+      81
+    ]
+  },
+  {
+    "file": "professional_law_test.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_law/test-00000-of-00001.parquet",
+    "sha256": "81cfdb63639fe7839da36aa1156e3f772a4521d532027d2c56f1db8fb30c6c7c",
+    "rows": 1534,
+    "selected_indices": [
+      753,
+      1461,
+      1308,
+      986,
+      576,
+      191,
+      126,
+      1234,
+      1022,
+      379
+    ]
+  },
+  {
+    "file": "college_physics_test.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_physics/test-00000-of-00001.parquet",
+    "sha256": "81b8eafc776b3109fd0ba9f527a7f759b07b92fe953743d3711086e5208aadca",
+    "rows": 102,
+    "selected_indices": [
+      48,
+      96,
+      86,
+      65,
+      37,
+      11,
+      7,
+      82,
+      67,
+      24
+    ]
+  },
+  {
+    "file": "high_school_world_history_test.parquet",
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_world_history/test-00000-of-00001.parquet",
+    "sha256": "abc9b0182e7cdd19ef7b70ec9734f62436f99e76c740c67f41155611eccbcd7d",
+    "rows": 237,
+    "selected_indices": [
+      94,
+      182,
+      163,
+      123,
+      72,
+      202,
+      23,
+      197,
+      15,
+      154
+    ]
+  }
+]

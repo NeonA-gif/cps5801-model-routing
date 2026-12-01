@@ -1,0 +1,42 @@
+[
+  {
+    "file": "models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "status": "downloaded",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "seconds": 365.7,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf"
+  },
+  {
+    "file": "models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "status": "downloaded",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "seconds": 575.9,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+  },
+  {
+    "file": "runtime/cpu.zip",
+    "status": "downloaded",
+    "bytes": 24708934,
+    "sha256": "91f8a36ec3c7ad12029d0b727deb7b3a08c0a8cc782009d0a54cb6aa15729985",
+    "seconds": 40.2,
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12101/llama-b12101-bin-win-cpu-x64.zip"
+  },
+  {
+    "file": "runtime/vulkan.zip",
+    "status": "downloaded",
+    "bytes": 37660414,
+    "sha256": "69bdca43a438aa4380549597d3553568f5b24a6c9d07cec70ff1aaaed05688e1",
+    "seconds": 53.7,
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12101/llama-b12101-bin-win-vulkan-x64.zip"
+  },
+  {
+    "file": "runtime/cuda124.zip",
+    "status": "downloaded",
+    "bytes": 287009688,
+    "sha256": "961ef5a9391a7c85fb6ae103ac0b993d5072abaa430084b3899f464982fa2dfa",
+    "seconds": 254.1,
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12101/llama-b12101-bin-win-cuda-12.4-x64.zip"
+  }
+]

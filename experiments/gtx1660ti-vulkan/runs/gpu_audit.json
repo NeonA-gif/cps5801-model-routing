@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "scope": "NEW local GPU reproduction runs E05/E06 - NOT the historical CPU checkpoint and NOT A5000",
+  "raw_generations": 240,
+  "calibration_questions": 60,
+  "test_questions": 60,
+  "checks": [
+    "disjoint questions",
+    "identical prompts across models",
+    "positive token counts",
+    "correct run IDs on every record",
+    "all four gate counts and accuracy match decisions",
+    "confidence denominators match test records"
+  ],
+  "hardware": {
+    "gpu": "NVIDIA GeForce GTX 1660 Ti, 6144 MiB, 536.40",
+    "os": "Windows-11-10.0.22621-SP0",
+    "python": "3.13.14",
+    "backend": "llama.cpp b12101 Vulkan",
+    "ngl": 99,
+    "precision": "Q4_K_M (4-bit)"
+  }
+}
